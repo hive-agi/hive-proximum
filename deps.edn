@@ -5,13 +5,13 @@
         ;; hive-addon: the IAddon contract this addon implements. Depending on
         ;; the contract lib rather than on a host namespace is what lets any
         ;; host, hive-mcp or not, mount this jar.
-        io.github.hive-agi/hive-addon {:mvn/version "1.1.16"}
+        io.github.hive-agi/hive-addon {:mvn/version "1.1.19"}
 
         ;; hive-dsl — Result monad, rescue/guard DSL, ADTs
-        io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}
+        io.github.hive-agi/hive-dsl {:mvn/version "0.8.6"}
 
         ;; hive-spi — the lifecycle and memory ports the shutdown hook binds.
-        io.github.hive-agi/hive-spi {:mvn/version "1.6.2"}
+        io.github.hive-agi/hive-spi {:mvn/version "1.6.4"}
 
         metosin/malli {:mvn/version "0.20.4"}
 
@@ -19,12 +19,12 @@
         ;; Keep this a Maven coord: a released artifact must not depend on a
         ;; git coord (the pom would carry an unresolvable dependency).
         io.github.hive-agi/hive-events
-        {:mvn/version "0.6.6"}
+        {:mvn/version "0.6.8"}
 
         ;; hive-di — typed config (defconfig + env/file/coalesce sources).
         ;; Used by hive-proximum.vec.config/ProximumVecConfig. Pinned to
         ;; the same version as hive-mcp to avoid downstream classpath drift.
-        io.github.hive-agi/hive-di {:mvn/version "0.5.4"}
+        io.github.hive-agi/hive-di {:mvn/version "0.5.7"}
 
         ;; Datahike — versioned Datalog with bitemporal support
         ;; Matches hive-mcp/hive-knowledge version for classpath compat
@@ -46,9 +46,9 @@
                       com.gfredericks/test.chuck
                       {:mvn/version "0.2.15"}
                       io.github.hive-agi/hive-test
-                      {:mvn/version "0.6.3"}
+                      {:mvn/version "0.6.4"}
                       io.github.hive-agi/hive-schemas
-                      {:mvn/version "0.2.6"}}
+                      {:mvn/version "0.2.8"}}
          ;; Proximum's HNSW vector ops use the JDK incubator vector
          ;; module (jdk.incubator.vector.FloatVector). The module is
          ;; opt-in — without --add-modules it's not on the runtime
